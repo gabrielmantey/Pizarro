@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vote Now - Bepoase Elections</title>
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Buttons -->
+  <div class="top-buttons">
+    <a href="results.html" class="nav-btn">View Results</a>
+    <a href="login.html" class="nav-btn">Admin Login</a>
+  </div>
+
+  <div class="voting-container">
+    <div id="candidate-card">
+      <img id="candidate-img" src="" alt="Candidate Image">
+      <h2 id="candidate-name"></h2>
+      <p id="candidate-position"></p>
+
+      <!-- Vote Menu Button -->
+      <button id="vote-menu-btn">
+        Choose Vote Option <i class="fas fa-chevron-down"></i>
+      </button>
+
+      <!-- Vote Options -->
+      <div id="vote-menu" class="hidden">
+        <button class="vote-btn vote" data-choice="yes">
+          <i class="fas fa-check-circle"></i> VOTE
+        </button>
+        <button class="vote-btn no-vote" data-choice="no">
+          <i class="fas fa-times-circle"></i> NO VOTE
+        </button>
+      </div>
+
+      <p id="confirmation-message"></p>
+    </div>
+  </div>
+
+  <!-- Firebase and Logic Scripts -->
+  <script type="module" src="firebase-init.js"></script>
+  <script type="module" src="candidates.js"></script>
+</body>
+</html>
